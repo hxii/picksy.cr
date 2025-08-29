@@ -1,0 +1,15 @@
+name: picksy
+version: 0.1.0
+description: |
+  A simple picker module for Crystal.
+
+authors:
+  - hxii <hxii@0xff.nu>
+
+dependencies:
+  crt:
+    github: maiha/crt.cr
+
+crystal: ">= 1.17.1"
+
+license: MIT
