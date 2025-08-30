@@ -2,12 +2,13 @@ image: alpine/latest
 packages:
   - git
 secrets:
-  - 098c0622-91c5-468f-a5a9-53b73dc1925d
+  - a06f233d-550e-4e99-bef9-b8bb23b49bfc
 sources:
   - git@git.sr.ht:~hxii/picksy
 tasks:
   - mirror: |
       cd picksy
+      ssh-keyscan -t rsa github.com >> ~/.ssh/known_hosts
       git remote add github git@github.com:hxii/picksy.cr.git \
          || true
       git push --mirror github
