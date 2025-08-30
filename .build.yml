@@ -8,7 +8,7 @@ sources:
 tasks:
   - mirror: |
       cd picksy
-      git remote add github https://github.com/hxii/picksy.cr.git \
+      git remote add github git@github.com:hxii/picksy.cr.git \
          || true
       git push --mirror github
 triggers:
